@@ -1,0 +1,5 @@
+{
+  "ConnectionStrings": {
+    "SQLServerConnection": "Server=(local)\\SQLEXPRESS;Database=TaskManager;Trusted_Connection=True;TrustServerCertificate=True;"
+  }
+}
